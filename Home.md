@@ -7,6 +7,7 @@ Welcome to the Estudio_de_usabilidad wiki!
 **2. Historias de usuario para VitaClick**
 
 **Historia de Usuario 1: Registro de Salud**
+
 Historia: Como paciente con tratamiento diario, quiero registrar una toma de medicación con su nombre y hora específica para organizar mi plan de salud y recibir avisos claros.
 
 Estimación: M.
@@ -17,6 +18,7 @@ Se puede seleccionar la hora exacta de la toma mediante un selector.
 Al guardar, el recordatorio aparece inmediatamente en la lista del día.
 
 **Historia de Usuario 2: Adaptabilidad Visual (Skins)**
+
 Historia: Como usuario con visión reducida, quiero cambiar a una piel (skin) de "Alto Contraste" para poder leer mis recordatorios sin depender de otra persona.
 
 Estimación: L.
@@ -27,6 +29,7 @@ Al seleccionar el tema de accesibilidad, los colores cambian a fondo negro y tex
 El tamaño de la fuente de todos los textos aumenta significativamente para facilitar la lectura.
 
 **Historia de Usuario 3: Control de Tareas y Progreso**
+
 Historia: Como usuario, quiero marcar mis medicinas como "completadas" y visualizar mi avance en una barra de estado para llevar un seguimiento real y motivador de mi salud durante el día.
 
 Estimación: S.
@@ -37,6 +40,7 @@ Al marcar una tarea, la barra de progreso general de la pantalla principal se ac
 La tarea cambia visualmente (se tacha o se vuelve gris) y es posible deshacer la acción.
 
 **Historia de Usuario 4: Asistencia de Emergencia (SOS)**
+
 Historia: Como persona mayor o con riesgo de crisis de salud, quiero tener un botón de SOS siempre visible para contactar con emergencias o familiares rápidamente sin tener que marcar ningún número.
 
 Estimación: S.
