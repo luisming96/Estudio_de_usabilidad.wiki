@@ -1,50 +1,36 @@
-Welcome to the Estudio_de_usabilidad wiki!
+1. Descripción de la Aplicación
+Como paciente, quiero gestionar mis tratamientos médicos y registros de automedicación mediante turnos inteligentes para optimizar mi adherencia diaria y garantizar mi seguridad farmacológica.
 
-**1. Descripción de la aplicación**
+2. Roles del Sistema
+Usuario (Paciente): Único perfil del sistema encargado de la gestión integral de fármacos, con capacidad para alternar entre el flujo de prescripción médica (pautada) y el de automedicación (puntual) según sus necesidades.
 
-"VitaClick es una herramienta web responsiva diseñada para la gestión de recordatorios de salud que permite monitorizar el progreso diario y ofrece asistencia rápida mediante un botón SOS y skins adaptables para garantizar la autonomía del usuario".
+3. Historias de Usuario por Releases
+**Release 1: Cimientos y Seguridad**
+Como usuario, quiero que mis datos se guarden en el navegador para no tener que reintroducirlos cada vez que acceda a la web.
 
-**2. Historias de usuario para VitaClick**
+Como usuario, quiero visualizar un reloj en tiempo real para verificar la hora exacta de mis tomas.
 
-**Historia de Usuario 1: Registro de Salud**
+Como usuario, quiero disponer de un buscador de medicinas para localizar rápidamente cualquier fármaco registrado.
 
-Historia: Como paciente con tratamiento diario, quiero registrar una toma de medicación con su nombre y hora específica para organizar mi plan de salud y recibir avisos claros.
+Como usuario, quiero tener un botón SOS destacado para contactar con emergencias o con un familiar asignado.
 
-Estimación: M.
+**Release 2: Inteligencia de Turnos**
+Como usuario, quiero que la app calcule automáticamente las horas de la tarde y noche tras poner la hora inicial para no hacer cálculos manuales.
 
-Condiciones de satisfacción:
-El usuario puede introducir el nombre del medicamento en un campo de texto.
-Se puede seleccionar la hora exacta de la toma mediante un selector.
-Al guardar, el recordatorio aparece inmediatamente en la lista del día.
+Como usuario, quiero ver mis medicinas organizadas en pestañas (Mañana, Tarde, Noche) según el horario que les corresponda.
 
-**Historia de Usuario 2: Adaptabilidad Visual (Skins)**
+Como usuario, quiero saber cuántos días de tratamiento me quedan en cada tarjeta para prever el fin de mi pauta.
 
-Historia: Como usuario con visión reducida, quiero cambiar a una piel (skin) de "Alto Contraste" para poder leer mis recordatorios sin depender de otra persona.
+**Release 3: Gráfico y Cumplimiento**
+Como usuario, quiero ver un gráfico circular que indique mi porcentaje de adherencia diaria sobre el total programado.
 
-Estimación: L.
+Como usuario, quiero botones de "Hecho" y "Deshacer" que actualicen mi progreso visual en tiempo real.
 
-Condiciones de satisfacción:
-Existe un selector de temas accesible en la interfaz principal.
-Al seleccionar el tema de accesibilidad, los colores cambian a fondo negro y texto amarillo/blanco de forma instantánea.
-El tamaño de la fuente de todos los textos aumenta significativamente para facilitar la lectura.
+Como usuario, quiero poder borrar registros y que el sistema oculte automáticamente los tratamientos ya caducados.
 
-**Historia de Usuario 3: Control de Tareas y Progreso**
+**Release 4: UX y Adaptabilidad**
+Como usuario, quiero poder alternar entre diferentes temas visuales (Estándar, Noche, Accesibilidad) para evitar fatiga ocular.
 
-Historia: Como usuario, quiero marcar mis medicinas como "completadas" y visualizar mi avance en una barra de estado para llevar un seguimiento real y motivador de mi salud durante el día.
+Como usuario, quiero que la aplicación sea totalmente funcional desde mi teléfono móvil.
 
-Estimación: S.
-
-Condiciones de satisfacción:
-Cada tarjeta de recordatorio tiene un botón visible para marcar como "Hecho".
-Al marcar una tarea, la barra de progreso general de la pantalla principal se actualiza automáticamente.
-La tarea cambia visualmente (se tacha o se vuelve gris) y es posible deshacer la acción.
-
-**Historia de Usuario 4: Asistencia de Emergencia (SOS)**
-
-Historia: Como persona mayor o con riesgo de crisis de salud, quiero tener un botón de SOS siempre visible para contactar con emergencias o familiares rápidamente sin tener que marcar ningún número.
-
-Estimación: S.
-
-Condiciones de satisfacción:
-Existe un botón rojo destacado de "SOS" fijo en la barra de navegación.
-Al pulsar el botón, se activa una confirmación visual de "Llamada de emergencia en curso".
+Como usuario, quiero que al empezar un nuevo día, el estado de las tomas se resetee a "Pendientes" automáticamente.
