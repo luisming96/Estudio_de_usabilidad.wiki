@@ -1,10 +1,13 @@
-1. Descripción de la Aplicación
+**1. Descripción de la Aplicación**
+
 Como paciente, quiero gestionar mis tratamientos médicos y registros de automedicación mediante turnos inteligentes para optimizar mi adherencia diaria y garantizar mi seguridad farmacológica.
 
-2. Roles del Sistema
+**2. Roles del Sistema**
+
 Usuario (Paciente): Único perfil del sistema encargado de la gestión integral de fármacos, con capacidad para alternar entre el flujo de prescripción médica (pautada) y el de automedicación (puntual) según sus necesidades.
 
-3. Historias de Usuario por Releases
+**3. Historias de Usuario por Releases**
+
 **Release 1: Cimientos y Seguridad**
 Como usuario, quiero que mis datos se guarden en el navegador para no tener que reintroducirlos cada vez que acceda a la web.
 
