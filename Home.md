@@ -96,3 +96,10 @@ Como paciente, necesito ver estadísticas generales sobre mi tratamiento para ev
 
 HU 25
 Como paciente, necesito recibir consejos sencillos que me ayuden a tomar mejor mi medicación en el día a día.
+
+
+**Usuarios de prueba: **
+
+**Paciente: correo1@gmail.com contraseña 1234**
+**Medico: correo2@gmail.com contraseña 1234**
+**Farmaceutico: correo3@gmail.com contraseña 1234**
