@@ -1,105 +1,42 @@
-**📋 Descripción de la Aplicación**
+# Historias de Usuario - VitaClick
 
-VitaClick es una aplicación web que ayuda a las personas a gestionar su medicación diaria y a comunicarse con profesionales sanitarios, reduciendo olvidos, errores en la toma de medicamentos y mejorando el seguimiento de los tratamientos.
+## La aplicacion en una frase
 
-**👥 Roles de Usuario**
+Software de apoyo al tratamiento farmacologico que ayuda al paciente a cumplir su medicacion y mejora la coordinacion entre paciente, medico y farmaceutico.
 
-Paciente: Persona que toma uno o varios medicamentos y necesita ayuda para organizarlos y cumplir correctamente su tratamiento.
+## Roles
 
-Médico: Profesional sanitario que prescribe tratamientos y necesita comprobar si sus pacientes los siguen adecuadamente.
+- Paciente: gestiona tomas, seguimiento y avisos diarios.
+- Medico: supervisa adherencia y ajusta tratamiento.
+- Farmaceutico: controla dispensacion, reposicion e interacciones.
 
-Farmacéutico: Profesional que dispensa medicamentos y debe asegurar la continuidad del tratamiento y la seguridad del paciente.
+## Historias de Usuario
 
-**📖 Historias de Usuario**
+Estructura usada:
 
-**🔹 Gestión básica y seguridad**
+Como [rol], quiero [accion] para [beneficio].
 
-HU 1
-Como usuario, necesito identificarme en la aplicación para que mis datos médicos estén protegidos y solo sean accesibles por los profesionales correspondientes.
+### Paciente
 
-HU 2
-Como paciente, tengo información médica importante (alergias, enfermedades crónicas) que a menudo se olvida o no se comunica bien, y necesito tenerla registrada para evitar errores en mi medicación.
+- HU1. Como paciente, quiero ver mis tomas por manana, tarde y noche para organizar mejor mi rutina diaria.
+- HU2. Como paciente, quiero marcar una toma como realizada para saber si ya he cumplido con la medicacion del dia.
+- HU3. Como paciente, quiero recibir avisos visuales de proximas tomas para reducir olvidos cuando estoy ocupado.
+- HU4. Como paciente, quiero acceder al prospecto digital y a instrucciones de uso de mis medicamentos para evitar errores en la administracion.
+- HU5. Como paciente, quiero localizar farmacias cercanas para conseguir medicacion cuando estoy fuera de casa.
 
-HU 3
-Como paciente, puedo sufrir una reacción adversa o una emergencia, y necesito una forma rápida y visible de pedir ayuda desde la aplicación.
+### Medico
 
-HU 4
-Como usuario, me resulta frustrante perder información al cerrar la aplicación, por lo que necesito que mis datos se conserven entre sesiones.
+- HU6. Como medico, quiero ver rapidamente que pacientes tienen baja adherencia para priorizar su seguimiento.
+- HU7. Como medico, quiero crear y actualizar prescripciones para mantener el tratamiento ajustado a la evolucion del paciente.
+- HU8. Como medico, quiero enviar instrucciones directas sobre cambios de dosis desde la aplicacion para que el paciente las reciba al instante.
 
-**🔹 Gestión diaria de la medicación**
+### Farmaceutico
 
-HU 5
-Como paciente, me cuesta recordar qué medicamentos debo tomar y en qué momento del día, especialmente cuando tengo varios tratamientos activos.
+- HU9. Como farmaceutico, quiero revisar posibles interacciones entre medicamentos para prevenir riesgos antes de dispensar.
+- HU10. Como farmaceutico, quiero notificar al paciente cuando su medicacion ya esta preparada para evitar interrupciones del tratamiento por falta de stock.
 
-HU 6
-Como paciente, necesito marcar cuándo he tomado un medicamento para no dudar después si ya lo he hecho o no.
+## Usuarios de prueba
 
-HU 7
-Como paciente, puedo olvidarme de una toma si estoy ocupado, por lo que necesito avisos visuales que me recuerden cuándo debo tomar mi medicación.
-
-HU 8
-Como paciente, necesito ver de forma clara si estoy cumpliendo correctamente mi tratamiento para motivarme a mejorar mis hábitos.
-
-HU 9
-Como paciente, me motiva ver mi constancia a lo largo del tiempo para no abandonar el tratamiento.
-
-HU 10
-Como paciente con muchos medicamentos, necesito encontrar rápidamente uno concreto sin perder tiempo buscándolo.
-
-**🔹 Seguimiento médico**
-
-HU 11
-Como médico, necesito ver rápidamente qué pacientes no están siguiendo bien su tratamiento para poder intervenir a tiempo.
-
-HU 12
-Como médico, necesito indicar claramente a mis pacientes qué medicamentos deben tomar, en qué cantidad y durante cuánto tiempo.
-
-HU 13
-Como médico, necesito revisar el historial de cumplimiento de un paciente para evaluar si el tratamiento está funcionando.
-
-HU 14
-Como médico, necesito modificar un tratamiento cuando la situación clínica del paciente cambia y asegurarme de que todos los implicados estén informados.
-
-HU 15
-Como médico, necesito comunicarme fácilmente con mis pacientes sin depender de otros canales externos.
-
-**🔹 Gestión farmacéutica**
-
-HU 16
-Como farmacéutico, necesito saber qué pacientes van a quedarse sin medicación próximamente para evitar interrupciones en el tratamiento.
-
-HU 17
-Como farmacéutico, necesito controlar cuántos medicamentos tiene cada paciente para gestionar mejor la reposición.
-
-HU 18
-Como farmacéutico, necesito asegurarme de que los medicamentos prescritos no producen interacciones peligrosas.
-
-HU 19
-Como farmacéutico, necesito llevar un registro de las dispensaciones por motivos de control y seguridad.
-
-HU 20
-Como farmacéutico, necesito avisar a los pacientes cuando su medicación esté lista o necesiten renovar la receta.
-
-**🔹 Información y apoyo al paciente**
-
-HU 21
-Como paciente, necesito consultar mi historial médico para entender mejor mi evolución.
-
-HU 22
-Como paciente, necesito información clara y oficial sobre los medicamentos que tomo para usarlos con seguridad.
-
-HU 23
-Como paciente, necesito localizar farmacias cercanas cuando me encuentro fuera de casa.
-
-HU 24
-Como paciente, necesito ver estadísticas generales sobre mi tratamiento para evaluar mi progreso a largo plazo.
-
-HU 25
-Como paciente, necesito recibir consejos sencillos que me ayuden a tomar mejor mi medicación en el día a día.
-
-
-**Usuarios de prueba: **
-
-**Paciente: correo1@gmail.com contraseña 1234**
-**Medico: correo2@gmail.com contraseña 1234**
-**Farmaceutico: correo3@gmail.com contraseña 1234**
+- Paciente: `correo1@gmail.com` / `1234`
+- Medico: `correo2@gmail.com` / `1234`
+- Farmaceutico: `correo3@gmail.com` / `1234`
